@@ -1,0 +1,129 @@
+<html>
+    <head>
+        <title>CSS 3.1</title>
+        <style>
+            body{
+                background-color: rgb(235, 226,213);
+                margin: 0;
+                /*display:flex;*/
+            }
+            .header{
+                background-color: rgb(3, 3,24);
+                color: white;
+                height: 70px;
+                display: flex;
+            }
+            .box{
+                width: 80%;
+                margin: auto;
+                display: flex;
+                margin-left: 150px;
+                padding: 10px;
+                align-items: center;
+            }
+            .a{
+                font-size: 20px;
+            }
+            .box1{
+                color: white;
+                margin-left: 70px;
+                font-size: 15px;
+            }
+            .card{
+                color: rgb(113, 149,255);
+            }
+            .contact{
+                background-color: rgb(3, 3,24);
+                color: white;
+                padding-inline: 70px;
+                border-radius: 15px;
+                width: 380px;
+                height: 700px;
+
+            }
+            .message{
+               background-color: snow;
+               padding-left: 50px;
+               /* margin-top: 40px; */
+               border-radius: 15px;
+               width: 470px;
+               height: 700px;
+            }
+            .text{
+                width: 45%;
+                padding: 15px;
+                margin: 5px;
+               border-radius: 15px;
+               border: 1px solid rgb(236, 236,236);
+            }
+            .text2{
+                width: 70%;
+                height: 50px;
+                color: white;
+                background-color: rgb(40, 40, 199);
+            }
+            .end{
+                color: white;
+                background-color: rgb(3, 3,24);
+               text-align: center;
+               padding: 5px;
+               margin-top: 40px;
+            }
+        </style>
+    </head>
+    <body>
+<div class="header">
+    <div class="box">
+        <h1 class="a">MyContact</h1>
+
+        <div class="box1">
+            <span="#">Elaqe</span>
+            <span="#">Users</span>
+        </div>
+    </div>
+</div>
+
+<div style="display: flex; margin-top: 30px; justify-content: space-around;">
+    <div class="contact">
+        <h2>Bizimle elaqe</h2>
+        <p>Suallariniz,teklifleriniz ve ya emekdasliq ucun bizimle<br/>
+        elaqe saxlaya bilersiniz.Size en qisa zamanda geri donus<br/>
+    edeceyik.</p>
+
+    <h4 class="card">Telefon</h4>
+    <p>+994 50 123 45 67</p>
+    <h4 class="card">Email</h4>
+    <p>info@example.com</p>
+    <h4 class="card">Unvan</h4>
+
+    <p>Baki,Azerbaycan</p>
+    </div>
+    <div class="message">
+        <h2>Mesaj Gonder</h2>
+        <p>Formu doldurun,sizinle elaqe saxlayaq.</p>
+
+    <form>
+        <input class="text" placeholder="Adinizi yazin"/>
+        <input class="text" placeholder="Email unvaniniz"/>
+<br/><br/>
+        <input class="text" placeholder="Telefon nomreniz"/>
+ <br/><br/>
+        <input class="text" placeholder="Movzu"/>
+ <br/><br/>
+        <texterea class="text1" placeholder="Mesajinizi yazin..">
+        </texterea>
+ <br/><br/>
+        <button class="text2">Gonder</button>
+    </form>
+    </div>
+
+
+</div>
+
+
+
+<div class="end">
+    <p>@ 2026 MyContact.Butun huquqlar qorunur.</p>
+</div>
+    </body>
+</html>
